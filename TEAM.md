@@ -9,8 +9,8 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền] | [điền] | Trưởng nhóm | [điền] |
-| 2 | [điền] | [điền] | [điền] | [điền] |
+| 1 | Bùi Anh Dũng | [điền] | Trưởng nhóm | [điền] |
+| 2 | Bùi Phước Anh | [điền] | [điền] | [điền] |
 
 ## Sử dụng AI
 
@@ -24,7 +24,13 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 Mỗi thành viên thêm một mục theo mẫu sau.
 
-### HoVaTenKhongDau-MSSV
+### BuiAnhDung-MSSV
+
+- Công việc đã làm và phần bài phụ trách [điền]
+- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
+- Điều đã học hoặc cách áp dụng vào dự án [điền]
+
+### BuiPhuocAnh-MSSV
 
 - Công việc đã làm và phần bài phụ trách [điền]
 - Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
