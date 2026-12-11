@@ -7,13 +7,10 @@
 
 ## Pitch của nhóm · tối đa nửa trang
 
-- **Kết luận / đề xuất:** Đề xuất chạy thử Trợ lý phân công việc sau họp trong 4 tuần ở chế độ **AI soạn nháp – trưởng nhóm duyệt**: AI trích xuất danh sách "ai làm gì, hạn khi nào" kèm trích dẫn câu thoại gốc và đánh dấu các dòng mơ hồ; trưởng nhóm chỉ duyệt các mục bị đánh dấu rồi xác nhận trong vòng 30 phút sau họp trước khi gửi cho nhóm.
-- **Lý do:**
-  - Giảm thời gian tổng hợp thủ công sau họp nhưng vẫn giữ toàn quyền kiểm soát đầu ra cho trưởng nhóm (AI không tự gửi phân công).
-  - Mỗi dòng đều gắn câu thoại gốc và cờ cảnh báo khi thiếu người nhận hoặc hạn, giúp đối chiếu nhanh thay vì nghe lại cả cuộc họp.
-  - Có ngưỡng dừng rõ ràng: phát hiện gán nhầm nghiêm trọng hoặc vượt thời gian duyệt mục tiêu sẽ tạm dừng ngay để sửa.
-- **Bằng chứng:** *Hiện trạng đã biết:* prototype mới chạy trên 5 đầu việc mẫu từ cuộc họp mô phỏng, chưa có số đo trên họp thật. *Kế hoạch đo trong 4 tuần thử (sau khi chốt quy tắc đồng ý ghi âm):* ghi nhận trên từng cuộc họp qua nhật ký lỗi 3 chỉ số: (1) tỷ lệ đầu việc đúng người nhận và đúng hạn không cần sửa, (2) số phút trưởng nhóm duyệt xong danh sách so với cách tổng hợp hiện tại, (3) số lỗi bỏ sót hoặc hiểu nhầm đề xuất thành cam kết.
-- **Việc cần quyết định:** Xin **Trưởng nhóm đã dùng AI** quyết định (1) đồng ý chạy thử 4 tuần trên cuộc họp của nhóm mình ở chế độ AI soạn nháp – trưởng nhóm duyệt và (2) cùng chốt tiêu chí "gán đúng" cùng điều kiện tạm dừng **trước lượt thử đầu (Tuần 1)**.
+- **Kết luận / đề xuất:** Chạy thử trợ lý phân công 4 tuần, **AI soạn nháp, trưởng nhóm duyệt**: AI liệt kê ai làm gì, hạn khi nào kèm câu gốc, đánh dấu dòng mơ hồ; trưởng nhóm xác nhận trong 30 phút sau họp.
+- **Lý do:** bớt tổng hợp thủ công mà AI không tự gửi việc; câu gốc giúp đối chiếu nhanh; gặp gán nhầm nghiêm trọng thì dừng ngay.
+- **Bằng chứng:** mới thử trên 5 đầu việc mẫu mô phỏng, chưa đo trên họp thật. Trong 4 tuần sẽ đo: tỷ lệ việc đúng người và hạn không cần sửa, số phút duyệt so với cách cũ, số lỗi bỏ sót hoặc biến đề xuất thành cam kết.
+- **Việc cần quyết định:** trưởng nhóm đã dùng AI đồng ý chạy thử ở nhóm mình và chốt tiêu chí "gán đúng", điều kiện tạm dừng **trước lượt thử đầu (Tuần 1)**.
 
 **Phản biện có khả năng gặp:** "Nếu AI hiểu nhầm lời trao đổi thành cam kết hoặc gán sai người nhận và hạn, tôi vẫn phải đọc lại toàn bộ thì dùng AI để làm gì?"
 
@@ -25,10 +22,10 @@ R: thực hiện · A: chịu trách nhiệm cuối · C: hỏi ý kiến trư�
 
 | Công việc / quyết định | R | A | C | I |
 | --- | --- | --- | --- | --- |
-| Chốt phạm vi thử, tiêu chí "gán đúng" và quy tắc đồng ý ghi âm | Phước Anh (AI PM) | Anh Dũng (Trưởng nhóm) | Trưởng nhóm đã dùng AI, Phụ trách bảo mật dữ liệu | Quản lý cấp trên, Thành viên nhận việc |
+| Chốt phạm vi thử, tiêu chí "gán đúng" và quy tắc đồng ý ghi âm | Phước Anh (AI PM) | Anh Dũng (Trưởng nhóm lab) | Trưởng nhóm đã dùng AI, Phụ trách bảo mật dữ liệu | Quản lý cấp trên, Thành viên nhận việc |
 | Xây prompt, pipeline trích xuất, màn duyệt gắn câu gốc và nhật ký lỗi | Anh Dũng (AI/Fullstack) | Phước Anh (AI PM) | Trưởng nhóm đã dùng AI | IT/hạ tầng |
 | Chạy thử trên cuộc họp được duyệt, đo lỗi và tổng hợp thời gian duyệt | Phước Anh (AI PM), Anh Dũng (AI/Fullstack) | Phước Anh (AI PM) | Trưởng nhóm tổng hợp thủ công, Thành viên nhận việc | Quản lý cấp trên |
-| Chuẩn bị hồ sơ kết quả thử và yêu cầu kết nối cho giai đoạn dùng thật | Phước Anh (AI PM) | Anh Dũng (Trưởng nhóm) | Phụ trách bảo mật dữ liệu, IT/hạ tầng | Quản lý cấp trên |
+| Chuẩn bị hồ sơ kết quả thử và yêu cầu kết nối cho giai đoạn dùng thật | Phước Anh (AI PM) | Anh Dũng (Trưởng nhóm lab) | Phụ trách bảo mật dữ liệu, IT/hạ tầng | Quản lý cấp trên |
 | **Tạm dừng hệ thống** khi có lỗi gán nhầm nghiêm trọng hoặc vi phạm đồng ý ghi âm | Anh Dũng (AI/Fullstack) | Phước Anh (AI PM) | Phụ trách bảo mật dữ liệu | Trưởng nhóm đã dùng AI, Trưởng nhóm tổng hợp thủ công, Quản lý cấp trên |
 | **Xin quyết định dùng chính thức** (duyệt triển khai chính thức sau pilot) | Phước Anh (AI PM) | Quản lý cấp trên\* | Trưởng nhóm đã dùng AI, Phụ trách bảo mật dữ liệu, IT/hạ tầng | Anh Dũng (AI/Fullstack), Thành viên nhận việc |
 

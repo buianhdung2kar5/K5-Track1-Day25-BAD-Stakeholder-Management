@@ -18,8 +18,8 @@ Khai báo theo [quy tắc dùng AI](RULES.md#sử-dụng-ai). Nếu không dùng
 
 | Công cụ | Dùng vào việc gì | Nhóm đã kiểm tra thế nào |
 | --- | --- | --- |
-| Claude Code | Soạn nháp phân công, bài 1, bài 3 và TEAM.md từ tài liệu dự án ngày 17–23 | [điền] |
-| Antigravity (Gemini) | Soạn nháp Bài 2, Bài 4, pitch cá nhân và phiếu điểm Team Health theo đề bài và tài liệu nhóm | Đọc đối chiếu từng mục với RUBRIC.md, Bài 1 và Bài 3; không bịa số đo họp thật, đánh dấu rõ phần tạm đề xuất chờ xác nhận |
+| Claude Code | Soạn nháp phân công, bài 1, bài 3, TEAM.md, pitch cá nhân của Dũng; rút gọn bài 2, bài 4 | Đối chiếu với RUBRIC.md và tài liệu dự án ngày 17–23; thái độ chưa phỏng vấn được ghi là giả định |
+| Antigravity (Gemini) | Soạn nháp Bài 2, Bài 4, pitch cá nhân và phiếu điểm Team Health theo đề bài và tài liệu nhóm | Đọc đối chiếu từng mục với RUBRIC.md, Bài 1 và Bài 3; không bịa số đo họp thật, điểm của Anh Dũng do Anh Dũng tự chấm |
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
@@ -27,9 +27,9 @@ Mỗi thành viên thêm một mục theo mẫu sau.
 
 ### BuiAnhDung-2A202603687
 
-- Công việc đã làm và phần bài phụ trách [điền]
-- Bằng chứng đóng góp, chẳng hạn tên file hoặc link commit [điền]
-- Điều đã học hoặc cách áp dụng vào dự án [điền]
+- Công việc đã làm và phần bài phụ trách: Trưởng nhóm; phân công; Bài 1 (stakeholder), Bài 3 (AI team), pitch cá nhân cho quản lý cấp trên, chấm Team Health; soát bài 2 và 4.
+- Bằng chứng đóng góp: `PHAN-CONG.md`, `report/team/01-stakeholder.md`, `report/team/03-ai-team.md`, commit `5cc1ace`.
+- Điều đã học hoặc cách áp dụng vào dự án: Người dùng trực tiếp và chịu trách nhiệm cần được cùng quyết định tiêu chí đúng; chức vụ cao chưa chắc thuộc nhóm quản lý chặt. Với dự án, cần có bộ ca đánh giá trước khi tăng mức tự động.
 
 ### BuiPhuocAnh-2A202604102
 
