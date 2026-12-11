@@ -19,13 +19,15 @@ Trước khi bàn, **mỗi người tự liệt kê ít nhất 6 stakeholder** (
 
 | Cần chốt | Kết quả | Dùng cho |
 | --- | --- | --- |
-| Dự án và việc AI hỗ trợ | [điền] | Cả 4 bài |
-| Giai đoạn hiện tại, vấn đề đang vướng | [điền] | Cả 4 bài |
-| Danh sách stakeholder đã gộp, thái độ từng người | [điền] | Bài 1, 2 |
-| Stakeholder chính và mối lo của họ | [điền] | Bài 2 |
-| Quyết định muốn xin và ai có quyền duyệt | [điền] | Bài 1, 2 |
-| Vai trò team đang có | [điền] | Bài 2, 3 |
-| Vị trí cần bổ sung số 1 | [điền] | Bài 3, 4 |
+| Dự án và việc AI hỗ trợ | Trợ lý phân công việc sau họp: AI soạn ai làm gì, hạn khi nào | Cả 4 bài |
+| Giai đoạn hiện tại, vấn đề đang vướng | Thử prototype mô phỏng; mới có 5 đầu việc mẫu, chưa đo trên họp thật | Cả 4 bài |
+| Danh sách stakeholder đã gộp, thái độ từng người | Xem [bài 1](report/team/01-stakeholder.md) | Bài 1, 2 |
+| Stakeholder chính và mối lo của họ | Trưởng nhóm đã dùng AI (thận trọng): AI gán sai người hoặc hạn | Bài 2 |
+| Quyết định muốn xin và ai có quyền duyệt | Cho thử AI soạn nháp, trưởng nhóm duyệt từng việc bị đánh dấu; trưởng nhóm quyết | Bài 1, 2 |
+| Vai trò team đang có | Phước Anh: AI PM kiêm điều phối. Anh Dũng: AI/Fullstack | Bài 2, 3 |
+| Vị trí cần bổ sung số 1 | Người phụ trách evals/dữ liệu | Bài 3, 4 |
+
+Bảng đã điền **đề xuất**, chờ Phước Anh xác nhận hoặc sửa.
 
 Chốt xong bảng này thì **không phải chờ nhau nữa** cho đến điểm chờ 2.
 
